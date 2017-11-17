@@ -1,0 +1,36 @@
+    Today,then yesterday’s topic,some questions about laptop battery.I hope your battery problems can be improved.
+If I install a modular bay battery, are my primary and modular bay batteries working at the same time to power my laptop computer?
+
+  No, the modular bay battery is used first, then the system automatically switches to the primary  laptop battery. This is a deliberate design to allow the most amount of run time to remain in the primary  laptop battery in case the modular bay battery is removed and replaced with an optical drive.
+For what use is the strip of LED lights on my laptop  battery?
+
+Most laptop  batteries have an LED indicator that allows users to see how much run time and how much overall battery life are available at the touch of a button. To check laptop  battery charge, press the button and the number of lights that appear will tell you charge status. If all lights appear, you have a fully charged battery. Each light that appears accounts for approximately 20% charge. To check the laptop  battery health, press and hold the status button on the battery charge gauge for at least 3 seconds. If no lights appear, the battery is in good condition and approximately more than 80 percent of its original charge capacity remains. Each light represents incremental degradation. If five lights appear, approximately less than 60 percent of the charge capacity remains, and you should consider replacing the laptop battery.
+What does  recommend for laptop battery storage for a long period of time?
+
+1.When storing for more than 4 days these guidelines can better preserve the life of your battery :2.Do not store laptop  batteries for long periods plugged into or attached to any power source. This includes AC adapters and laptop security carts plugged into an outlet.3.Laptop batteries, including those stored in laptop systems, should maintain an Operational Storage Temperature of 0° to 35°C (32° to 95°F).Batteries may be stored in the laptop or outside of the laptop.4.Charge batteries before storing. The recommended charging time should not exceed 1 hour. Typically, this should charge the battery to between 80% and 100%. (Some discharge will take place over time. Stored laptop  batteries are expected to discharge 10-15% over a four month period, for your information.)
+What is a battery slice?
+
+Some  laptops have a battery that attaches to the bottom of the system, providing additional runtime for the laptop.
+What can I do to make my laptop battery last longer?
+
+There are several things you can do to make your laptop battery last longer :1.Choose the right battery. Under the same use conditions, a lower capacity battery will wear out faster than a higher capacity battery because it has to be charged more often.2.Use the laptop battery 's saving controls to reduce battery use in your normal day. For example, turn the Bluetooth off if it is not needed; reduce the screen brightness when conditions permit.3.Avoid exposure to extreme temperatures. If the system is exposed to extreme cold or hot temperatures, allow it to warm up/cool down before use and before charging.Contrary to last decades' batteries, modern lithium ion batteries do not need to be fully discharged to maintain health.All laptop  batteries wear with use and time. When you find the runtime is no longer satisfactory, it may be time to purchase a new laptop battery.
+Should I completely discharge my laptop  battery before I charge it?
+
+No, with current lithium ion batteries this practice does not improve the runtime of the battery. This practice is a holdover from the days in which NiMH batteries were usedDo I need to charge my  laptop battery fully when I get a new system or a new battery?While not required, it is recommended to fully charge your battery..
+I generally do not unplug/undock my laptop. Does this hurt the battery?
+
+No, the laptop battery has built in controls which stop the charging process when the battery is full.
+How do I check the Health of my laptop battery?
+
+  I  advise you to check the health of your battery regularly. Battery life will decline over time. Batteries are a consumable item
+
+Why does the battery have a different warranty period than my system?
+  Standard battery warranty is one year. Batteries are a consumable item. All batteries degrade with time and use. The warranty is very similar to common auto warranties which exclude consumable items such as tires.  .
+
+Why Does My Portable laptop  Battery Indicate Less Than 100% Charge in Microsoft Windows?
+      Battery Charge Reporting in Windows
+     When the  laptop battery charge is fully charged to 100%, the Charge Field Effect Transistor (FET) will stop charging the battery. Afterwards, the battery will naturally discharge during use. When the  laptop battery charge drops to 95%, the Charge FET will begin to apply a trickle charge to the battery and again charge the battery to 100%. This is working as designed and is intended to extend the physical life of the battery.
+      Battery Charge Reporting in System Setup
+      If you enter the System Setup utility (BIOS), the battery charge should be reported at 100%. If it is not, charge the  laptop battery until it reaches 100% in the BIOS.
+       Yesterday and today, basically the laptop battery most of the problems are explained in detail, there are other problems, I hope you continue to pay attention to my blog, continue to understand!
+Good luck!

@@ -1,0 +1,26 @@
+    
+        This article has information to common questions about laptop battery including how to choose the best  battery for you; battery life and how to make your laptop battery last longer between charges; how to install and charge your battery, and much more
+        most laptops use lithium ion batteries, which can swell for a variety of reasons such as age, number of charge cycles, or exposure to high heat. While a swollen pack does not represent a safety concern, damaged or swollen components should not be used. Should you have an issue with a laptop battery pack swelling, we recommend discontinuing use and replacing it with a replacement battery.
+         Note : Please see the title of the section  below, in order to see the contents.
+How long does your laptop battery last? When should I consider replacing it ?
+         All rechargeable batteries wear out with time and usage. As time and cumulative use increase, the performance will degrade. For the typical user, noticeable reduction in run time generally will be observed after 18 to 24 months. For a power user, reduction in run time generally may be experienced prior to 18 months. We recommend buying a new laptop battery when the run time does not meet your needs. Information on Extending the Life of your Battery.
+How should I choose between two laptop  batteries with different Watt hours (Whr) available on one system?
+        A Higher Watt hours (Whr) on the same system under the same operating conditions will generally deliver longer battery run time. For example, if you compare the same system, running the same applications, the 53Whr laptop battery would provide approximately 65% more run time than the 32Whr battery.
+How should I choose the right battery for my new system?
+        When choosing a laptop battery, the main quality that you need to consider is the amount of energy that can be stored in a battery. This is measured in Watt- Hours (Whr). For longer runtime per charge, choose a laptop battery with a greater Whr rating
+ Note: When used under the same conditions, a lower capacity  laptop battery will wear out faster than a higher capacity battery because it has to be charged more often.
+How do I charge my  laptop battery? How long does it take for a  laptop battery to fully recharge?
+        The battery charges in the laptop when the laptop is connected to an AC power source via the AC adapter. The charge time varies depending on the system. If the system supports ExpressChargeT™ , the laptop battery typically will have greater than 80% charge after about an hour of charging, and fully charge in about 2 hours with the system off.
+What is ExpressCharge™?
+          For a system advertised as having the ExpressCharge™ feature, the  laptop battery typically will have greater than 80% charge after about an hour of charging and fully charge in about 2 hours with the system off.
+Can a laptop battery be "overcharged"?
+          No, the battery is designed to stop using the charger when it reaches full charge.
+When docked or AC adapter is plugged into a wall outlet, am I using my battery charge?
+           No
+Is it easy to install a laptop battery?
+
+          Is it easy to install a battery? Yes, very easy. First, make sure all open files are saved. Be sure to remove the Ac Adapter and that the computer is off before trying to install or replace a laptop battery.
+What is a modular bay battery?
+          In some laptop systems ，it offers a  laptop battery that can be used in the optical drive media bay (DVD/CD drive bay). This enables the use of two  laptop batteries, potentially extending the available run time.
+
+          The above part is about how to maintain your laptop battery some methods,there are many ways to continue to update tomorrow,to understand the information,your laptop battery will no langger cause you trouble.

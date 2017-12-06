@@ -1,0 +1,27 @@
+Do you know the minimum percentage of laptop battery charge? Now the battery is less than 95% before charging, how can we adjust its charging ratio? Can I adjust from the power options in Windows 7?
+
+      Lenovo notebook separate power management software can be set, Business Series Asus notebooks seem to have similar applications, if there is no such software can try through the power options, but may not work.
+
+     Threshold, a domain or a system of boundaries known as the threshold, its value is called the threshold. Charging threshold, that is, our own set of starting and ending points, the external power supply is not open, the battery will start or stop charging according to the remaining capacity.
+
+      Adjust laptop battery charging threshold
+
+      In general, the long-term non-use of the laptop battery, the battery charge starting value should be set to 96%. Because the battery is fully discharged due to self-discharge phenomenon, the battery power down to 96% generally takes about 50 days or so, just equal to about one and a half months of discharge and charge finishing interval.
+
+     When adjusted and applied, the “Uncharged” status is displayed
+
+     But if you often need to shuttle back and forth between the office and the equipment floor and switch between AC adapter and battery power frequently, you should set the charge start value to 6% so you do not have to charge for shortening the charge cycle The number of times, and shorten the battery life.
+
+       Adjust laptop battery charging threshold
+
+Precautions:
+
+1, the charging threshold set, only comes with or after the installation of battery management software operating conditions effective;
+
+2, the termination of charging at least 4% higher than the percentage of starting charging;
+
+3, due to battery aging, the charging threshold is generally set higher than the ideal value of 2%;
+
+4, when the charge to stop the percentage is less than 100%, please charge the battery once every three months 100% (usually should try to avoid the battery is fully charged and fully discharged).
+
+    Reasonable adjustment of the percentage of our laptop battery not only for our own convenience but also for the battery is also a great benefit, be regarded as a form of battery maintenance, battery life also increased relative to reduce our expenses.

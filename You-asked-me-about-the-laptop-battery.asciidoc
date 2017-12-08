@@ -1,0 +1,43 @@
+  Many of my friends have doubts about laptop battery maintenance, and the online explanation can be varied, or even misleading. Believe it with the tutorial, it is better to listen to the author advise: any intention to stop the battery charge and discharge behavior are the persecution of the battery. So, if you want to keep the battery alive for years, just use the battery while you’re carrying it, and plug it in when you get back to your office or home.
+
+“Charge and discharge times” is not plugging times
+
+Many of my friends are worried about their computer batteries will hang up ahead of schedule, it is because after listening to such a sentence: “a laptop battery can charge and discharge 500 times.”
+
+So to say, is it a day a full charge, a year and a half later on the battery “end of life” it? NO, you are wrong. Charge the battery from 0% to 100%, and then use light to 0%. Such a complete process is considered as a charge-discharge cycle, so tossing back and forth 500 times will you be able to significantly reduce the life of a battery Can also be used, but battery life is shortened), accidentally pulled off the charging line, let alone a cycle, not even 0.01 times.
+
+So from the number of charge and discharge on the “laptop battery is very fragile,” the conclusion of friends, you are fooled.
+
+The battery is not on the contrary, not good
+
+Talking about the problems encountered by this friend, many people are afraid of “loss of charge and discharge times,” just put the battery removed to put aside, and put it is for several months, in fact, this is wrong. Battery is not plugged in the computer, will self-discharge, when the battery is too low, the battery may be due to excessive discharge can not afford any charge, direct “sudden death.” On the other hand, if a single battery is placed in an excessive state for a long time, the battery capacity may be lost and the battery life may be shortened.
+
+The best storage method is to maintain the battery power at about 50%, even so, I suggest you best charge and discharge it once a month to prevent the loss of life, because the current stagnation, will make the battery capacity more and more The smaller the problem, this creates a question for friends. To put it plainly or sentence: Do not let the battery “rest” on the right.
+
+Fever is the most easily overlooked “battery killer”
+
+Compared to the “kind-hearted bad things” habits, even more frightening is the impact of extreme temperature conditions on battery life. To Apple Macbook notebook, for example, the official nominal temperature range is 10 ℃ to 35 ℃, beyond this range of temperature will make the battery discharge efficiency is reduced, so as to affect the battery life. Even if the ambient temperature is right, the high temperature inside the computer can destroy the battery. Therefore, it is very important to keep the inside of the laptop clean and airy, which is what we really care about when using the notebook.
+
+The best way to maintain is “just about to use”
+
+The best way to maintain the laptop battery, not long-term shelve the battery, nor is it as try to plug the charging line, but “homeopathic”, there is a little power supply, no power when the battery, do not deliberately change your Use the mode so that the charge in the battery is in a state of flux. If you want your computer to be powered down more slowly, turn off Wi-Fi, Bluetooth, and lower screen brightness when not needed, and reduce the use of batteries in extreme temperatures to keep the laptop airy and prevent temperature over High, in order to really extend the battery life, in addition to any method is “kind-hearted bad things.” As long as the normal use of such a photo, before you phase out the computer, the basic need not worry about the battery hangs.
+
+Laptop battery is not used correctly, there is likely to be a problem of premature failure
+
+User question:
+
+There is a saying is “too high state of electricity (with the same low state of charge) has a negative impact on the life of lithium batteries, it is recommended that each charge is not full of lithium battery power, Up to 80%. "Does this view make sense?
+
+A: On hold when in power
+
+Excessive amount of state can easily affect the battery life, but if the battery is used frequently, there is no need to deliberately reduce the charge, with the charge with the charge.
+
+I heard that the laptop will lose power when connected to the battery adapter, is not used when the AC should pull the battery?
+
+A: Currently on the market notebook products are protected against overcharge protection, the battery is full, the computer will automatically cut off the battery current input, the battery will not charge bad, so unplug the battery is not necessary.
+
+How to use cell phone battery?
+
+A: The use of mobile phone battery and notebook battery described earlier basically the same, with the use of charge is like, do not wait until the battery is about to run out and then recharge, so that the battery can be in a very long period of time to maintain the best condition
+
+Whether it is a laptop battery or cell phone battery, we should be reasonable to use, rather than not using or abuse, understanding of these methods, then take good care of your battery it

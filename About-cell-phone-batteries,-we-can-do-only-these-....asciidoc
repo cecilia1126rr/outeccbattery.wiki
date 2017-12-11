@@ -1,0 +1,27 @@
+Following the Samsung mobile phone battery explosion, recently, more and more Apple users respond, mobile phones often appear abnormal automatic shutdown phenomenon.
+
+       Specific performance when the remaining charge of 25% ~ 35%, forced shutdown, and need to recharge the state to boot again, and power display and shutdown before the same.
+
+      It is said that due to the arrival of winter, the low temperature led to the battery is not used before the above conditions, but more and more powder said that the same situation will occur indoors, the interpretation of the temperature is too low, do not buy it , There is such a situation, it is really very delay, very curious, but Apple’s performance at the beginning of a lot of fruit powder are chilling, give no explanation, can only do repairs to replace the battery, and over-warranty At your own expense. So far, Apple automatically shut down the door and did not find the exact cause, the battery, system, motherboard, the weather may be the culprit, no matter why, we know the little knowledge of mobile phone battery is always good.
+
+cell phone battery
+
+1. About overcharging
+
+I believe many small partners, if not 100% of the electricity will start to panic. Many people go to bed before going to sleep every day to dawn. In fact, if you use the original charging equipment, fully charged will automatically stand by, and this time it is practical charger power, does not use the battery, so the battery will not have any effect. But if it is not the original charging equipment, continuous charging will damage the battery, speed up the loss of the battery oh!
+
+2 About remaining battery
+
+Sometimes it is a mistake to wait for the battery to be recharged when using a mobile phone. Now the cell phone battery is not suitable for over-discharge, over-discharge of lithium batteries there is a serious risk that may cause permanent battery loss, the most serious may not even boot, so when you use, see low battery reminder Be sure to charge in time.
+
+3 on the charging environment
+
+If the temperature is too low, the low-temperature protection mechanism of the lithium battery will cause no chemical reaction of the substance in the battery and thus can not be charged or the charging speed will be slowed down. When the temperature is too high, the lithium battery will be unstable and the performance of the rechargeable battery material will be degraded, Battery cycle life will also be greatly reduced, or even cause an explosion! Try to charge the phone at a more suitable temperature, away from high temperatures.
+
+4 on the new battery
+
+Previous partners bought a new mobile phone, the phone will use the electricity, and then charge, repeated several times, which is called activation. However, the current lithium battery, in fact, do not need to do so. The new battery does not have to be fully discharged after each charge, can be charged at any time. Mobile phone batteries will have low power protection, if the long-term low-voltage case does not charge, over time will not go in, because the battery voltage is too low will not be able to activate the charging circuit, and finally only replace the battery, outweigh the benefits.
+
+5 on the power consumption
+
+Many small partners may encounter such a situation: the battery power consumption faster and faster, and a charge is easy to full. This situation may be virtual performance, the memory part of the battery aging, battery detection is not accurate, the battery is obviously 30% off, but a charger, and then boot, and the battery is displayed at 40% or more , Disconnect the charger, after a while may shut down again. The solution is to replace the new phone battery.

@@ -1,0 +1,13 @@
+These days, we get a lot of our work done on laptops, which means laptop battery life is a huge priority for any laptop user. Wouldn’t it be good, then, to learn how to prolong thelife of your laptop battery? Here are a few useful tips to do just that.
+
+     They can’t be overcharged, even though you leave your laptop battery plugged in for a long period of time. When the battery hits 100%, it’ll stop charging.
+
+     Leaving your laptop battery completely drained will damage it. Batteries have limited lifespans. So no matter what you do, yours will age from the very first time you charge it. This is because as time passes, the ions will no longer be able to flow efficiently from the anode to the cathode, thereby reducing its capacity.
+
+     Besides its being naturally prone to deterioration, your laptop battery can degrade due to higher-than-normal voltages, which happens when you keep your battery fully charged at all times. Even though a modern laptop battery cannot be overcharged, doing so will add a stress factor that will harm your laptop battery.
+
+     Both extremely high temperaturesand low temperaturescan also reduce battery capacity and damage its components. The same goes for storing a battery for long periods of time, which can lead to the state of extreme discharge. Another factor is physical damage. Remember that laptop batteries are made up of sensitive materials, and physical collision can damage them.
+
+     Now that you know some facts about your laptop battery, it’s time to learn how to delay its demise:Never leave your battery completely drained.Don’t expose your battery to extremely high or low temperatures.
+
+     If possible, charge your battery at a lower voltage.If you need to use your laptop for a long period of time while plugged into a power source, it’s better to remove the battery.       This is because a plugged-in laptop generates more heat which will damage your laptop battery.When you need to store your battery for a few weeks, you should recharge your battery to 40% and remove it from your laptop for storage.These are just a few tips on extending the life of your hardware. There are many more ways you can maximize your hardware efficiency and extend its longevity.

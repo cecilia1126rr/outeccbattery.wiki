@@ -1,0 +1,44 @@
+ There is nothing more annoying than a laptop that showing “Low Battery”. Usually it is not a hardware fault, but the weakening battery of the notebook. We have 10 tips on how to extend the life of your laptop while using the laptop.
+
+1.Regular defragmentation
+
+Defragmenting helps your hard drive work faster, regular defragmentation can make the hard drive to maintain efficient state. The quicker the mocing hard drive works lesser is the load placed on the buttery.So ,your battery can last longer
+
+2. Low the screen brightness
+
+Most of the computer’s screen brightness can be adjusted, there are some can even reduce the CPU operating frequency. In the use of battery, reduce these parameters can be more effective to extend the battery life.
+
+
+3.Shut down the programs background
+
+There are some programs running in the background, although they can not directly see the operation of these procedures, but are in the consumption of CPU processing power, of course, also consumes the battery power. The best way is to close all the unnecessary procedures in the background, in order to extend the battery life.
+
+4.Reduce the peripheral equipment
+
+USB devices (including your mouse), Wi-Fi wireless connection can consume the battery energy, when the equipment is not in use, it is better to pull out or shield out.
+
+5.Add more memory
+
+More memory means that the notebook does not have to go over the virtual memory. Virtual memory is built on the hard disk, obviously access to memory power consumption is low, so more memory than the hard disk, can reduce power consumption.
+
+6.Empty the CD/DVD Drives
+
+Even if you don’t intend to use it,don’t leave any CD/DVDS as leftovers in the drives.A spinning drive sucks battery power like a sponge.
+
+7.Keep the pin clean
+
+Here we suggest that every few months to clean up the battery metal touch pin, you can use the cloth soaked with alcohol. This can ensure that the battery inside the power, can be more effectively transmitted to the various components to consume.
+
+8. Exercise your battery
+
+“Do nothing” to stay for a long time. Once charged, you should use it at least once every two or three weeks. Of course, do not let your lithium battery completely run out  the power, to keep the battery away from memory effect .
+
+9. Hibernate instead of sleep
+
+When your laptop goes to sleep, it uses a small amount of power to power its RAM and keep its system state loaded in memory, allowing it to wake up and resume in just a few seconds. When your laptop hibernates, it saves its system state to disk and powers off, using almost no power.
+
+If you’re not going to be using your laptop for a few hours, place it into hibernate mode rather than sleep mode to conserve even more battery power. Sleep mode doesn’t use a lot of battery power, but hibernate uses as much as having the computer powered off.
+
+10. Reduce operating temperature
+
+Reduce the temperature of the laptop can make it works more efficient . Using for  a  long time notebook, the internal will accumulate lots of dust, which may make the notebook internal working temperature rise. Regular cleaning the notebook out of dust is important to extent the life of battery.

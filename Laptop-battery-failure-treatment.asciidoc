@@ -1,0 +1,13 @@
+Our laptop battery still can not work normally when you exhaust the last resort, then became an abandoned battery, then how can we let it deal with it?
+NiMH laptop batteries have been scrapped, the same capacity, the voltage of nickel-cadmium batteries to change?
+1. Laptop battery can be replaced, what type, how much capacity is not important, the key is the shape, the voltage should be the same.
+
+2. If the shape, the same voltage, nickel-cadmium batteries can also be used.
+
+3. Just the nickel-chromium battery memory effect is very obvious. Use must pay attention to the principle of exhaustion, otherwise it will soon be scrapped.
+
+4. For the failed battery can be handled as follows: The first manual discharge, directly connected to the load at both ends of the electrode, forced discharge, and then charge, repeated more than three times, the power can be effectively restored.
+
+5. If it is invalid, it can only replace the batteries, nickel-metal hydride batteries in the larger electronics market can buy.
+
+Whether it is for a laptop battery or batteries, follow the above principles, your computer will be fully revived, but usually we have to pay more maintenance of our laptop battery.

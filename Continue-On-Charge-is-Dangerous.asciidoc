@@ -1,0 +1,14 @@
+Unlike the PC that must be connected to a charger source to be used, the laptop makes you more freely use it because it is equipped with a battery. When compared to a PC, this obviously becomes more value than a laptop. But actually we need to socket the plug from the laptop after the battery is fully charged? Is it dangerous?
+Actually that is harmful to the laptop battery is not the length of laptops connected to the power source or not. For Lithium batteries, which affects laptop batteries are the following:
+1. Battery Cycle
+The more often you let the laptop load 100% and use it up to 0% empty, then the faster your battery cycle runs out. For that, you should not often let your laptop to 0% condition. During use, it’s better to keep your laptop connected to the power source.
+Note: The battery condition from 100% to 0% is calculated by one battery cycle.
+
+1. Temperature
+What makes laptop batteries quickly damaged is not the length of time the charging, but the temperature laptop itself. The hotter your laptop, the faster your battery will be damaged. If your laptop is often hot, you can buy a Cooler Fan to cool the surface of the laptop. Or, you can also unplug your laptop battery once the refill process is complete.
+
+2. Store Battery
+Did you know, Lithium batteries will continue to decrease even if not used! For example when you unplug the battery from the laptop and store it in the closet, the capacity of the stored battery will continue to decrease.
+Note: The life of the stored Lithium battery will be longer if it stores it in 10% condition compared to 100% condition.
+
+So, the conclusion letting the laptop the laptop continue in the discharge condition is not dangerous as long as do not let it overheat. During the fair use, a laptop that is charged will continue to make the battery life longer lasting.
